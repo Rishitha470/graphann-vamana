@@ -1,0 +1,8 @@
+build/
+*.bin
+*.fbin
+*.ibin
+*.fvecs
+*.ivecs
+.DS_Store
+Thumbs.db
